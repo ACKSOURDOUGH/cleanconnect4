@@ -1,0 +1,20 @@
+[
+  {
+    "id": 1,
+    "address": "123 Main St",
+    "time": "Aug 6, 10:00 AM",
+    "status": "pending"
+  },
+  {
+    "id": 2,
+    "address": "456 Beach Rd",
+    "time": "Aug 6, 3:00 PM",
+    "status": "pending"
+  },
+  {
+    "id": 3,
+    "address": "789 Pine St",
+    "time": "Aug 7, 9:00 AM",
+    "status": "accepted"
+  }
+]
